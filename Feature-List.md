@@ -21,3 +21,4 @@ I have been experimenting with the Javascript getUserMedia and exploring the rea
 
 
 ### Bonus: Share Your Routine on Social Media
+### Bonus: Take the Skin Type Quiz & get suggestions for ingredients to try. 
