@@ -1,1 +1,1 @@
-Welcome to the Dont-Forget-The-Skin wiki!
+This clone of 'Remember the Milk' is skincare-themed. This app allows a user to add steps (products) to their lists (days of the week) and track the efficacy of each product. Add steps to your morning and evening routines. Track active ingredients and special treatments. Track the day you open a product, how big it was, and how long it lasts you. 
