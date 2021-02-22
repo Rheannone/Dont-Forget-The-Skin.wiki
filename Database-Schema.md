@@ -13,6 +13,7 @@ A sophisticated tagging system allows for creative usage of a small amount of da
 | id        | int         |
 | full-name         | char         |
 | email         | varchar         |
+| hashedPassword         | string         |
 | createdAt         | timestamp        |
 | progressPhotoUrl         | varchar         |
 
