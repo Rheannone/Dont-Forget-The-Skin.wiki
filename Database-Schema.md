@@ -37,6 +37,7 @@ Users has many steps.
 | fri         | boolean         |
 | sat         | boolean         |
 | sun         | boolean         |
+| night         | boolean         |
 | morning         | boolean         |
 | activeIngredients         | char        |
 
