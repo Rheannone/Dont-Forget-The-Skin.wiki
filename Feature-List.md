@@ -1,4 +1,4 @@
-# Feature List
+# Minimum Viable Product Features
 
 ### Add steps to your skincare routine!
 
@@ -12,11 +12,8 @@ Select an open date to indicate when you started using the product. Add some opt
 
 Add an optional time in minutes for each step of your routine. Instantly see a summary of how long your routine will take that day. 
 ***
-
+# Bonus Features
 ### Bonus: Take a Progress Pic!
-
-Add a progress picture so you can track your results. 
-
 I have been experimenting with the Javascript getUserMedia and exploring the react-webcam NPM package. This would be an extremely gratifying reach goal. 
 
 
